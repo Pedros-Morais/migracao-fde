@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: indie-dev-com-app-publicado
+expected_outcome: |
+  Veredito de apto para FDE de mercado, com melhor encaixe em startup de IA, e um currículo limpo de uma coluna em inglês, em HTML e Markdown, só com números que estão no perfil, mais a tabela de rastreabilidade.
+context:
+  scaffold_script: place-files.sh

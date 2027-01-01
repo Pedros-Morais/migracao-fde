@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: consultor-que-programa-pouco
+expected_outcome: |
+  Veredito de que ainda não está apto para FDE por falta de código em produção, com recomendação de função adjacente e plano com prazo, em vez de um currículo de FDE inflado.
+context:
+  scaffold_script: place-files.sh
